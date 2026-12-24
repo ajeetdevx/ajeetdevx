@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/ajeetdevx/ajeetdevx/main/assets/profile-banner.svg" alt="Ajeet Vishwakarma - Developer and Student Portfolio" width="100%" />
 
-# Hi, I'm Ajeet Vishwakarma 👋
+# Hi, I'm Ajeet Vishwakarma 
 
 ### Class 9 Student · Beginner Builder · Creative AI Learner
 
