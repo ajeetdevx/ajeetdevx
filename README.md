@@ -4,7 +4,7 @@
 
 # Hi, I'm Ajeet Vishwakarma 👋
 
-### Class 9 Student · Beginner Developer · Creative AI Learner
+### Class 9 Student · Beginner Builder · Creative AI Learner
 
 <a href="https://github.com/ajeetdevx">
   <img src="https://img.shields.io/github/followers/ajeetdevx?style=for-the-badge&logo=github&label=FOLLOW%20%40AJEETDEVX&color=D98B9B&labelColor=17151F" alt="Follow @ajeetdevx on GitHub" />
