@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ajeetdevx/ajeetdevx/main/assets/profile-banner.svg" alt="Ajeet Vishwakarma - Developer and Student Portfolio" width="100%" />
+<img src="https://raw.githubusercontent.com/ajeetdevx/ajeetdevx/main/assets/profile-banner.svg" alt="Ajeet Vishwakarma(ajeetdevx) - Developer and Student Portfolio" width="100%" />
 
 # Hi, I'm Ajeet Vishwakarma 👋
 
