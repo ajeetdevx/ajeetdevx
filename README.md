@@ -4,11 +4,6 @@
 
 # Hi, I'm Ajeet Vishwakarma 
 
-<a href="#projects" class="devx-button">
-  <span class="devx-icon">✦</span>
-  EXPLORE MY PROJECTS
-  <span class="devx-arrow">↗</span>
-</a>
 
 ### Class 9 Student · Beginner Builder · Creative AI Learner
 
