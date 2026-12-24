@@ -46,12 +46,13 @@ I believe good projects begin with curiosity. Every small project helps me learn
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
   <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=323330" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
 > **Student Developer:** I am still learning, so I focus on honest practice, clear ideas and continuous improvement.
 
-## Featured Project
+## Featured Projects
 
 ### ANVIL AI
 
@@ -65,29 +66,27 @@ ANVIL AI is a responsive AI workspace concept designed for ideas such as:
 - 📝 Summarization
 - 🌗 Dark and light themes
 
-<table>
-  <tr>
-    <td><strong>Type</strong></td>
-    <td>Web project and Android WebView app</td>
-  </tr>
-  <tr>
-    <td><strong>Technology</strong></td>
-    <td>HTML, CSS and JavaScript</td>
-  </tr>
-  <tr>
-    <td><strong>Release</strong></td>
-    <td>2.0.0</td>
-  </tr>
-  <tr>
-    <td><strong>APK Size</strong></td>
-    <td>36.8 KB</td>
-  </tr>
-</table>
-
 <p>
-  <a href="https://ajeetdevx.github.io/ajeetdevx/projects/anvil-ai/"><img src="https://img.shields.io/badge/View_Project_Details-D98B9B?style=for-the-badge&logoColor=white" alt="View ANVIL AI project details" /></a>
+  <a href="https://ajeetdevx.github.io/ajeetdevx/projects/anvil-ai/"><img src="https://img.shields.io/badge/View_Project_Details-D98B9B?style=for-the-badge&logoColor=white" alt="View ANVIL AI details" /></a>
   <a href="https://github.com/ajeetdevx/anvil-ai"><img src="https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View ANVIL AI source code" /></a>
   <a href="https://github.com/ajeetdevx/anvil-ai/releases/download/v2.0.0/ANVIL-AI-debug.apk"><img src="https://img.shields.io/badge/Download_APK-6f42c1?style=for-the-badge&logo=android&logoColor=white" alt="Download ANVIL AI APK" /></a>
+</p>
+
+### APK Studio
+
+APK Studio is an Android-focused APK catalog and installer project with:
+
+- 🔎 Search and app discovery
+- 📂 Category filters and sorting
+- 📦 File size and version information
+- ⬇️ Direct APK download links
+- 📱 Android installation workflow
+- 🎨 A polished, responsive catalog design
+
+<p>
+  <a href="https://ajeetdevx.github.io/ajeetdevx/projects/apk-installer/"><img src="https://img.shields.io/badge/View_Project_Details-D98B9B?style=for-the-badge&logoColor=white" alt="View APK Studio details" /></a>
+  <a href="https://github.com/ajeetdevx/apk-installer"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View APK Studio repository" /></a>
+  <a href="https://github.com/ajeetdevx/apk-installer/releases/download/apk-installer-debug-2026.12.24/app-debug.apk"><img src="https://img.shields.io/badge/Download_Debug_APK-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Download APK Studio APK" /></a>
 </p>
 
 ## My Portfolio
