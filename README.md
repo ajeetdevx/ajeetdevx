@@ -6,8 +6,11 @@
 
 ### Class 9 Student · Beginner Developer · Creative AI Learner
 
+<a href="https://github.com/ajeetdevx">
+  <img src="https://img.shields.io/github/followers/ajeetdevx?style=for-the-badge&logo=github&label=FOLLOW%20%40AJEETDEVX&color=D98B9B&labelColor=17151F" alt="Follow @ajeetdevx on GitHub" />
+</a>
 <a href="https://ajeetdevx.github.io/ajeetdevx/">
-  <img src="https://img.shields.io/badge/✦_Explore_My_Projects-Portfolio-D98B9B?style=for-the-badge&labelColor=17151F&logoColor=white" alt="Explore My Projects" />
+  <img src="https://img.shields.io/badge/✦_EXPLORE_MY_PROJECTS-PORTFOLIO-D98B9B?style=for-the-badge&labelColor=17151F" alt="Explore My Projects" />
 </a>
 
 [![GitHub](https://img.shields.io/badge/GitHub-@ajeetdevx-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajeetdevx)
@@ -107,6 +110,7 @@ My portfolio contains project details, features, benefits and source-code links 
 
 - **GitHub:** [@ajeetdevx](https://github.com/ajeetdevx)
 - **Portfolio:** [Explore my projects](https://ajeetdevx.github.io/ajeetdevx/)
+- **Follow:** [Follow @ajeetdevx](https://github.com/ajeetdevx)
 
 ---
 
