@@ -12,6 +12,7 @@ I enjoy learning by building and turning curious ideas into useful projects.
 
 [![GitHub profile](https://img.shields.io/badge/GitHub-@ajeetdevx-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajeetdevx)
 [![Featured project](https://img.shields.io/badge/Featured%20project-anvil--ai-D98B9B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajeetdevx/anvil-ai)
+[![All projects](https://img.shields.io/badge/All%20projects-View%20repositories-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajeetdevx?tab=repositories)
 
 </div>
 
