@@ -72,9 +72,9 @@ ANVIL AI is a responsive AI workspace concept designed for ideas such as:
   <a href="https://github.com/ajeetdevx/anvil-ai/releases/download/v2.0.0/ANVIL-AI-debug.apk"><img src="https://img.shields.io/badge/Download_APK-6f42c1?style=for-the-badge&logo=android&logoColor=white" alt="Download ANVIL AI APK" /></a>
 </p>
 
-### APK Studio
+### APK Installer
 
-APK Studio is an Android-focused APK catalog and installer project with:
+APK Installer is an Android-focused APK catalog and installer project with:
 
 - 🔎 Search and app discovery
 - 📂 Category filters and sorting
@@ -84,9 +84,9 @@ APK Studio is an Android-focused APK catalog and installer project with:
 - 🎨 A polished, responsive catalog design
 
 <p>
-  <a href="https://ajeetdevx.github.io/ajeetdevx/projects/apk-installer/"><img src="https://img.shields.io/badge/View_Project_Details-D98B9B?style=for-the-badge&logoColor=white" alt="View APK Studio details" /></a>
-  <a href="https://github.com/ajeetdevx/apk-installer"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View APK Studio repository" /></a>
-  <a href="https://github.com/ajeetdevx/apk-installer/releases/download/apk-installer-debug-2026.12.24/app-debug.apk"><img src="https://img.shields.io/badge/Download_Debug_APK-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Download APK Studio APK" /></a>
+  <a href="https://ajeetdevx.github.io/ajeetdevx/projects/apk-installer/"><img src="https://img.shields.io/badge/View_Project_Details-D98B9B?style=for-the-badge&logoColor=white" alt="View APK Installer details" /></a>
+  <a href="https://github.com/ajeetdevx/apk-installer"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View APK Installer repository" /></a>
+  <a href="https://github.com/ajeetdevx/apk-installer/releases/download/apk-installer-debug-2026.12.24/app-debug.apk"><img src="https://img.shields.io/badge/Download_Debug_APK-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Download APK Installer APK" /></a>
 </p>
 
 ## My Portfolio
