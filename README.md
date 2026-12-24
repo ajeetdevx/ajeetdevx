@@ -1,11 +1,15 @@
 <div align="center">
 
-# Hi, I'm Ajeet Vishwakarma 👋
+# Ajeet Vishwakarma
 
-### Developer | Exploring AI & building useful things
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2600&pause=900&color=D98B9B&center=true&vCenter=true&width=620&height=45&lines=Exploring+AI+and+creative+technology;Building+ideas+into+useful+experiences;Learning%2C+building%2C+and+growing" alt="Exploring AI, building useful ideas, learning and growing" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-ajeetdevx-181717?style=for-the-badge&logo=github)](https://github.com/ajeetdevx)
-[![Profile repository](https://img.shields.io/badge/Featured%20project-anvil--ai-6f42c1?style=for-the-badge)](https://github.com/ajeetdevx/anvil-ai)
+**Developer · AI enthusiast · Lifelong learner**
+
+I enjoy learning by building and turning curious ideas into useful projects.
+
+[![GitHub](https://img.shields.io/badge/GitHub-ajeetdevx-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajeetdevx)
+[![Featured project](https://img.shields.io/badge/Featured%20project-anvil--ai-D98B9B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajeetdevx/anvil-ai)
 
 </div>
 
@@ -13,26 +17,24 @@
 
 ## About me
 
-I'm Ajeet, a developer who enjoys learning by building. I'm exploring AI-powered ideas and working on projects that turn them into useful experiences.
+I'm Ajeet, a developer exploring AI and creative technology. I like experimenting, learning new things, and improving with every project.
 
-- 🤖 Interested in AI and creative technology
-- 🛠️ Learning, experimenting, and improving one project at a time
-- 🌱 Always open to new ideas and collaboration
+- 🤖 Curious about AI and how it can make useful things
+- 🛠️ Learning by building, one idea at a time
+- 🌱 Open to new ideas and collaboration
 
 ## Featured project
 
-### [anvil-ai](https://github.com/ajeetdevx/anvil-ai)
+### 🔨 [anvil-ai](https://github.com/ajeetdevx/anvil-ai)
 
-A place for my AI experiments and ideas. Check out the repository and follow along as it grows.
+My AI project — a place to experiment, learn, and keep building.
 
-## Say hello
+## Find me
 
-You can find me here on [GitHub](https://github.com/ajeetdevx) — feel free to explore my projects or connect.
-
----
+[GitHub · @ajeetdevx](https://github.com/ajeetdevx)
 
 <div align="center">
 
-*Thanks for stopping by! ✨*
+*Thanks for visiting — more ideas are on the way. ✨*
 
 </div>
