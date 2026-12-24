@@ -1,23 +1,117 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ajeetdevx/ajeetdevx/main/assets/profile-banner.svg" alt="Ajeet Vishwakarma — Developer Portfolio" width="100%" />
+<img src="https://raw.githubusercontent.com/ajeetdevx/ajeetdevx/main/assets/profile-banner.svg" alt="Ajeet Vishwakarma - Developer and Student Portfolio" width="100%" />
 
-# Ajeet Vishwakarma
+# Hi, I'm Ajeet Vishwakarma 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2600&pause=900&color=D98B9B&center=true&vCenter=true&width=620&height=45&lines=Developer+%26+AI+Enthusiast;Building+ideas+into+real+projects;Learning%2C+creating%2C+and+growing" alt="Developer and AI enthusiast" />
+### Class 9 Student · Beginner Developer · Creative AI Learner
 
 <a href="https://ajeetdevx.github.io/ajeetdevx/">
-  <img src="https://img.shields.io/badge/✦_Explore_My_Projects-Click_Here-D98B9B?style=for-the-badge&labelColor=17151F&logoColor=white" alt="Explore My Projects" />
+  <img src="https://img.shields.io/badge/✦_Explore_My_Projects-Portfolio-D98B9B?style=for-the-badge&labelColor=17151F&logoColor=white" alt="Explore My Projects" />
 </a>
+
+[![GitHub](https://img.shields.io/badge/GitHub-@ajeetdevx-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajeetdevx)
 
 </div>
 
-<br>
+---
+
+## About Me
+
+I am a **Class 9 student** who enjoys learning technology and building simple projects with HTML, CSS and JavaScript.
+
+I am especially interested in:
+
+- 🤖 Artificial Intelligence and creative technology
+- 🌐 Building useful and easy-to-use websites
+- 💻 Learning programming step by step
+- 📚 Improving my knowledge through practice and experimentation
+
+I believe good projects begin with curiosity. Every small project helps me learn something new and become better than yesterday.
+
+## My Goals
+
+- Improve my web development skills
+- Learn JavaScript more deeply
+- Explore Artificial Intelligence projects
+- Create useful apps and websites
+- Keep learning and building consistently
+
+## Skills I Am Learning
+
+<p>
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=323330" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+> **Student Developer:** I am still learning, so I focus on honest practice, clear ideas and continuous improvement.
+
+## Featured Project
+
+### ANVIL AI
+
+ANVIL AI is a responsive AI workspace concept designed for ideas such as:
+
+- 💬 AI chat interface
+- ✍️ AI writing tools
+- 💻 Coding assistance
+- 📖 Study tools
+- 🌍 Translation
+- 📝 Summarization
+- 🌗 Dark and light themes
+
+<table>
+  <tr>
+    <td><strong>Type</strong></td>
+    <td>Web project and Android WebView app</td>
+  </tr>
+  <tr>
+    <td><strong>Technology</strong></td>
+    <td>HTML, CSS and JavaScript</td>
+  </tr>
+  <tr>
+    <td><strong>Release</strong></td>
+    <td>2.0.0</td>
+  </tr>
+  <tr>
+    <td><strong>APK Size</strong></td>
+    <td>36.8 KB</td>
+  </tr>
+</table>
+
+<p>
+  <a href="https://ajeetdevx.github.io/ajeetdevx/projects/anvil-ai/"><img src="https://img.shields.io/badge/View_Project_Details-D98B9B?style=for-the-badge&logoColor=white" alt="View ANVIL AI project details" /></a>
+  <a href="https://github.com/ajeetdevx/anvil-ai"><img src="https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View ANVIL AI source code" /></a>
+  <a href="https://github.com/ajeetdevx/anvil-ai/releases/download/v2.0.0/ANVIL-AI-debug.apk"><img src="https://img.shields.io/badge/Download_APK-6f42c1?style=for-the-badge&logo=android&logoColor=white" alt="Download ANVIL AI APK" /></a>
+</p>
+
+## My Portfolio
+
+My portfolio contains project details, features, benefits and source-code links in an easy-to-understand layout.
 
 <div align="center">
 
-I build, learn, and turn creative ideas into useful digital experiences.
+[![Explore Projects](https://img.shields.io/badge/Explore_All_Projects-D98B9B?style=for-the-badge&labelColor=17151F)](https://ajeetdevx.github.io/ajeetdevx/)
 
-[![GitHub](https://img.shields.io/badge/@ajeetdevx-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ajeetdevx)
+</div>
+
+## Education
+
+- 🎓 Studying in **Class 9**
+- 📖 Interested in computer science and technology
+- 🧪 Learning by creating small projects and experiments
+
+## Connect With Me
+
+- **GitHub:** [@ajeetdevx](https://github.com/ajeetdevx)
+- **Portfolio:** [Explore my projects](https://ajeetdevx.github.io/ajeetdevx/)
+
+---
+
+<div align="center">
+
+**Learning today. Building for tomorrow.** ✨
 
 </div>
