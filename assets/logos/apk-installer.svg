@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="APK Installer logo">
+  <defs>
+    <linearGradient id="apBg" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#132126"/>
+      <stop offset="1" stop-color="#18202B"/>
+    </linearGradient>
+    <linearGradient id="apStroke" x1="8" y1="8" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FE3B5"/>
+      <stop offset="1" stop-color="#48B8D0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="46" height="46" rx="14" fill="url(#apBg)" stroke="url(#apStroke)" stroke-opacity=".55"/>
+  <path d="M24 12v14m0 0-5.5-5.5M24 26l5.5-5.5" stroke="url(#apStroke)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13 28v5.5a2.5 2.5 0 0 0 2.5 2.5h17a2.5 2.5 0 0 0 2.5-2.5V28" stroke="#EAFBF4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="34.5" cy="13.5" r="2.2" fill="#6FE3B5"/>
+</svg>

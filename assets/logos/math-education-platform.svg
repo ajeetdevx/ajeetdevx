@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="MathVerse Pro logo">
+  <defs>
+    <linearGradient id="mvBg" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E1A26"/>
+      <stop offset="1" stop-color="#2F1D28"/>
+    </linearGradient>
+    <linearGradient id="mvStroke" x1="6" y1="6" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3C178"/>
+      <stop offset="1" stop-color="#D98B9B"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="46" height="46" rx="14" fill="url(#mvBg)" stroke="url(#mvStroke)" stroke-opacity=".6"/>
+  <path d="M14 14h20v4.2H20.4l7.6 6.1-7.6 6.1H34v4.2H14v-3.8l8.1-6.5-8.1-6.5V14Z" fill="url(#mvStroke)"/>
+  <circle cx="34.5" cy="14" r="2.2" fill="#F3C178"/>
+</svg>

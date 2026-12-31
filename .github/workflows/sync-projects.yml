@@ -1,0 +1,42 @@
+name: Sync portfolio projects & releases
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync GitHub repos, releases, logos & README
+        env:
+          GITHUB_OWNER: ajeetdevx
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: add GEMINI_API_KEY in Settings -> Secrets and variables -> Actions
+          # to enable AI-written feature summaries and release notes on new versions.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/sync_projects.py
+
+      - name: Commit updated catalog if changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/projects.json assets/logos projects README.md
+            git commit -m "chore: auto-sync projects and release stats"
+            git push
+          else
+            echo "No portfolio changes detected."
+          fi
