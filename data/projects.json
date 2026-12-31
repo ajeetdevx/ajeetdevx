@@ -1,0 +1,438 @@
+{
+  "meta": {
+    "owner": "ajeetdevx",
+    "displayName": "Ajeet Vishwakarma",
+    "portfolioUrl": "https://ajeetdevx.github.io/ajeetdevx/",
+    "lastSyncedAt": "2026-12-31T18:20:00Z",
+    "aiProvider": "deterministic-fallback",
+    "counterNamespace": "ajeetdevx-portfolio",
+    "totalProjects": 4,
+    "totalDownloads": 12,
+    "latestUpdates": [
+      {
+        "date": "2026-12-25",
+        "slug": "math-education-platform",
+        "type": "new-app",
+        "title": "New Project Added: MathVerse Pro",
+        "summary": "Class 1–12 Mathematics learning platform with Hindi + English support, chapters, practice, tests, notes, and formulas."
+      },
+      {
+        "date": "2026-12-23",
+        "slug": "anvil-ai",
+        "type": "release",
+        "title": "ANVIL AI Android v2.0.0",
+        "summary": "Debug-signed offline Android APK (36.8 KB) bundling the Phase 1 & Phase 2 AI workspace frontend."
+      }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "anvil-ai",
+      "repo": "anvil-ai",
+      "name": "ANVIL AI",
+      "tagline": "Your all-in-one lightweight AI workspace for web and Android.",
+      "description": "A responsive AI workspace featuring chat, writing, coding, study, image, translation, and summarization tool previews — bundled as both a static web app and an offline-capable Android WebView APK.",
+      "category": "AI",
+      "tags": ["AI Workspace", "Web + Android", "Offline"],
+      "visibility": "public",
+      "status": "Active · Demo Mode",
+      "isNew": false,
+      "featured": true,
+      "logo": "assets/logos/anvil-ai.svg",
+      "liveDemoUrl": null,
+      "pendingLiveDemoUrl": "https://ajeetdevx.github.io/anvil-ai/",
+      "liveDemoNote": "Enable GitHub Pages on anvil-ai (main / root) to activate the live web demo link.",
+      "sourceUrl": "https://github.com/ajeetdevx/anvil-ai",
+      "downloadUrl": "https://github.com/ajeetdevx/anvil-ai/releases/download/v2.0.0/ANVIL-AI-debug.apk",
+      "downloadLabel": "Download APK",
+      "version": "v2.0.0",
+      "sizeLabel": "36.8 KB APK",
+      "platform": "Web + Android",
+      "techStack": ["HTML5", "CSS3", "JavaScript", "Android WebView"],
+      "stars": 1,
+      "downloads": 12,
+      "updatedAt": "2026-12-23T16:38:23Z",
+      "metricsKey": "anvil-ai",
+      "preserveOnSync": false,
+      "features": [
+        {
+          "title": "AI Chat Interface",
+          "description": "Responsive conversation UI with Enter-to-send, Shift+Enter newlines, timestamps, copy controls, suggested prompts, and clear-chat option."
+        },
+        {
+          "title": "7 Workspace Tool Previews",
+          "description": "Includes AI Chat, AI Writer, AI Coding, AI Study, AI Image Generator, AI Translator, and AI Summarizer inside one cohesive dashboard."
+        },
+        {
+          "title": "Local Chat History",
+          "description": "Conversations are auto-titled from the first message and stored in LocalStorage so you can revisit or delete chats anytime."
+        },
+        {
+          "title": "Dark & Light Themes",
+          "description": "Built-in theme switcher persisted locally on your device for comfortable day or night usage."
+        },
+        {
+          "title": "Hash-Based Navigation",
+          "description": "Fast single-page navigation using URL hash routes so back/forward works cleanly on static hosts like GitHub Pages."
+        },
+        {
+          "title": "Offline Android APK",
+          "description": "Native Android WebView shell serves the bundled frontend locally with zero internet permission required (36.8 KB debug APK)."
+        }
+      ],
+      "howItWorks": [
+        {
+          "step": "01",
+          "title": "Open Home or Dashboard",
+          "description": "Launch the web app or Android APK to access the sidebar navigation and six quick-access workspace cards."
+        },
+        {
+          "step": "02",
+          "title": "Pick a Tool & Enter Prompt",
+          "description": "Select AI Chat or preview any of the writing, coding, study, image, translation, or summarization screens."
+        },
+        {
+          "step": "03",
+          "title": "Local Demo Reply & Storage",
+          "description": "In Phase 2, replies run as transparent demo previews in your browser. Chat titles and theme preferences stay saved locally."
+        }
+      ],
+      "setupSteps": [
+        {
+          "title": "Install on Android (Fastest)",
+          "description": "Tap 'Download APK' to get ANVIL-AI-debug.apk (36.8 KB). Open the file on Android and allow installation from your browser if prompted."
+        },
+        {
+          "title": "Run on PC / Browser",
+          "description": "Clone the repository and open index.html directly in any browser — no build step, npm install, or backend required.",
+          "command": "git clone https://github.com/ajeetdevx/anvil-ai.git"
+        },
+        {
+          "title": "Build Debug APK Locally (Optional)",
+          "description": "On Linux with Java, Android SDK tools, Python 3, and smali installed, run the included packaging script.",
+          "command": "./android/build-apk.sh"
+        }
+      ],
+      "notes": "Demo mode uses honest local preview text — no messages are sent to an external AI API or server. The APK is debug-signed for testing, not Play Store distribution.",
+      "changelog": [
+        {
+          "version": "v2.0.0",
+          "date": "2026-12-23",
+          "title": "ANVIL AI Android v2.0.0",
+          "changes": [
+            "Bundled Phase 1 & Phase 2 frontend into a 36.8 KB offline Android WebView APK.",
+            "Added transparent demo-mode replies, local chat history, timestamps, and copy controls.",
+            "Included dark/light theme persistence and mobile-ready sidebar navigation."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "math-education-platform",
+      "repo": "math-education-platform",
+      "name": "MathVerse Pro",
+      "tagline": "Complete Class 1–12 Mathematics learning platform with Hindi & English support.",
+      "description": "A colorful, modern math education website designed for students from basic to competitive levels — covering chapters, practice questions, mock tests, downloadable notes, formula bank, and progress tracking.",
+      "category": "Education",
+      "tags": ["Class 1–12", "Hindi + English", "EdTech"],
+      "visibility": "public",
+      "status": "Active · Web App",
+      "isNew": true,
+      "featured": true,
+      "logo": "assets/logos/math-education-platform.svg",
+      "liveDemoUrl": null,
+      "pendingLiveDemoUrl": "https://ajeetdevx.github.io/math-education-platform/",
+      "liveDemoNote": "Enable GitHub Pages on math-education-platform (main / root) to activate the live web demo link.",
+      "sourceUrl": "https://github.com/ajeetdevx/math-education-platform",
+      "downloadUrl": null,
+      "downloadLabel": null,
+      "version": "v1.0.0",
+      "sizeLabel": "Static Web App",
+      "platform": "Web (Responsive)",
+      "techStack": ["HTML5", "CSS3", "JavaScript", "LocalStorage"],
+      "stars": 0,
+      "downloads": null,
+      "updatedAt": "2026-12-25T06:53:42Z",
+      "metricsKey": "math-education-platform",
+      "preserveOnSync": false,
+      "features": [
+        {
+          "title": "Class 1 to 12 Curriculum",
+          "description": "Structured chapter-wise learning system spanning Beginner, Intermediate, Advanced, and Competitive math levels."
+        },
+        {
+          "title": "Hindi + English Support",
+          "description": "Bilingual learning experience so students can understand concepts and formulas comfortably in their preferred language."
+        },
+        {
+          "title": "Practice & Mock Tests",
+          "description": "Dedicated practice questions, quizzes, and mock test pages with step-by-step solutions to build exam confidence."
+        },
+        {
+          "title": "Formula Bank & Notes",
+          "description": "Quick-reference formula sheets and downloadable study notes organized for fast revision before tests."
+        },
+        {
+          "title": "Student Progress Dashboard",
+          "description": "Multi-page dashboard tracking learning sections via browser storage (storage.js) across desktop, tablet, and phone."
+        },
+        {
+          "title": "Dark & Light Modes",
+          "description": "Modern responsive interface with switchable dark/light themes built using clean HTML, CSS, and vanilla JavaScript."
+        }
+      ],
+      "howItWorks": [
+        {
+          "step": "01",
+          "title": "Choose Class & Chapter",
+          "description": "Open the Chapters or Classes section and pick a math topic matching your grade and skill level."
+        },
+        {
+          "step": "02",
+          "title": "Study Notes & Formulas",
+          "description": "Read concise notes, browse the Formula Bank, and follow step-by-step worked examples in Hindi or English."
+        },
+        {
+          "step": "03",
+          "title": "Practice & Track Progress",
+          "description": "Solve practice problems, attempt mock tests, and view your saved activity inside the Student Dashboard."
+        }
+      ],
+      "setupSteps": [
+        {
+          "title": "Clone the Repository",
+          "description": "Download the project files to your computer using Git or GitHub's Download ZIP button.",
+          "command": "git clone https://github.com/ajeetdevx/math-education-platform.git"
+        },
+        {
+          "title": "Open in Browser",
+          "description": "Open index.html in any modern browser to explore chapters, practice, tests, notes, and formulas locally."
+        },
+        {
+          "title": "Enable GitHub Pages (For Live Link)",
+          "description": "In repo Settings → Pages, choose branch 'main' and '/ (root)'. The portfolio auto-sync will then activate the Live Demo button."
+        }
+      ],
+      "notes": "Some advanced sections listed in the README (such as AI Math Solver and Calculator) are planned for future updates. Live Demo will automatically turn active once GitHub Pages is turned on for this repo.",
+      "changelog": [
+        {
+          "version": "v1.0.0",
+          "date": "2026-12-25",
+          "title": "Initial Multi-Page Release",
+          "changes": [
+            "Added pages for Home, Chapters, Dashboard, Formulas, Notes, Practice, and Tests.",
+            "Built modular JS architecture with app.js, data.js, storage.js, and script.js.",
+            "Added responsive dark/light layout for mobile, tablet, and desktop."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "apk-installer",
+      "repo": "apk-installer",
+      "name": "APK Installer",
+      "tagline": "Curated Android APK catalog with search, filters, and direct downloads.",
+      "description": "A polished Android APK catalog and installer app designed for browsing trusted apps, searching quickly, filtering by category, inspecting file sizes and versions, and downloading APKs cleanly.",
+      "category": "Android",
+      "tags": ["Android", "APK Catalog", "Utility"],
+      "visibility": "public",
+      "status": "Catalog Ready",
+      "isNew": false,
+      "featured": true,
+      "logo": "assets/logos/apk-installer.svg",
+      "liveDemoUrl": null,
+      "pendingLiveDemoUrl": null,
+      "liveDemoNote": "Android-first utility app. Install the APK directly on your device.",
+      "sourceUrl": "https://github.com/ajeetdevx/apk-installer",
+      "downloadUrl": "https://github.com/ajeetdevx/apk-installer/releases/download/apk-installer-debug-2026.12.24/app-debug.apk",
+      "downloadLabel": "Download Debug APK",
+      "version": "2026.12.24",
+      "sizeLabel": "819.1 KB APK",
+      "platform": "Android (Kotlin)",
+      "techStack": ["Kotlin", "Android", "Automation", "APK"],
+      "stars": 0,
+      "downloads": null,
+      "updatedAt": "2026-12-24T12:00:00Z",
+      "metricsKey": "apk-installer",
+      "preserveOnSync": true,
+      "features": [
+        {
+          "title": "Organized APK Catalog",
+          "description": "Displays curated APK entries with app names, categories, descriptions, version numbers, and accurate file sizes."
+        },
+        {
+          "title": "Fast Search & Discovery",
+          "description": "Instant search bar to locate any app in the collection without scrolling through scattered links."
+        },
+        {
+          "title": "Category Filters & Sorting",
+          "description": "Filter apps by category and sort the catalog to quickly browse newest or most useful utilities."
+        },
+        {
+          "title": "Direct Download Workflow",
+          "description": "One-tap APK download links hand off cleanly to Android's native installation confirmation prompt."
+        },
+        {
+          "title": "Automated Catalog Updates",
+          "description": "Designed with an automation step that scans newly added APK files and refreshes the catalog metadata."
+        },
+        {
+          "title": "Polished Mobile UI",
+          "description": "Clean, responsive interface focused on trust, readability, and easy tap targets on Android phones."
+        }
+      ],
+      "howItWorks": [
+        {
+          "step": "01",
+          "title": "Place Trusted APKs",
+          "description": "The repository owner drops verified APK files inside the project's catalog directory."
+        },
+        {
+          "step": "02",
+          "title": "Auto-Build Catalog",
+          "description": "Automation scans the folder, extracts metadata (name, size, version), and updates the catalog index."
+        },
+        {
+          "step": "03",
+          "title": "Browse & Install",
+          "description": "Users search, filter, tap Download, and Android handles security approval before installation."
+        }
+      ],
+      "setupSteps": [
+        {
+          "title": "Download the Installer APK",
+          "description": "Use the 'Download Debug APK' button (819.1 KB) to download app-debug.apk to your Android phone."
+        },
+        {
+          "title": "Allow App Installation",
+          "description": "Open the downloaded APK and grant permission for your browser or file manager to install apps from this source."
+        },
+        {
+          "title": "Keep Repository Accessible",
+          "description": "Ensure the apk-installer repo visibility matches your sharing goal so public visitors can access the source and release link."
+        }
+      ],
+      "notes": "Only install APK files from sources you trust. If the repository is set to private on GitHub, public visitors may need repository access to download the APK or view its code.",
+      "changelog": [
+        {
+          "version": "2026.12.24",
+          "date": "2026-12-24",
+          "title": "Debug Release 2026.12.24",
+          "changes": [
+            "Published app-debug.apk (819.1 KB) with search, category filters, and sorting.",
+            "Added automated catalog workflow and direct download experience."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "developer-profile",
+      "repo": "ajeetdevx",
+      "name": "Developer Profile",
+      "tagline": "Auto-updating GitHub profile README and dark-rose portfolio hub.",
+      "description": "Ajeet Vishwakarma's public GitHub profile and responsive portfolio website — featuring live project discovery, view & download tracking, rich project guides, a smart Project AI assistant, and automated version syncing.",
+      "category": "Web",
+      "tags": ["Portfolio", "Automation", "GitHub Pages"],
+      "visibility": "public",
+      "status": "Live",
+      "isNew": false,
+      "featured": false,
+      "logo": "assets/logos/developer-profile.svg",
+      "liveDemoUrl": "https://ajeetdevx.github.io/ajeetdevx/",
+      "pendingLiveDemoUrl": null,
+      "liveDemoNote": null,
+      "sourceUrl": "https://github.com/ajeetdevx/ajeetdevx",
+      "downloadUrl": null,
+      "downloadLabel": null,
+      "version": "v2.0.0",
+      "sizeLabel": "Static Site",
+      "platform": "Web (GitHub Pages)",
+      "techStack": ["HTML5", "CSS3", "JavaScript", "GitHub Actions", "Python"],
+      "stars": 1,
+      "downloads": null,
+      "updatedAt": "2026-12-31T18:20:00Z",
+      "metricsKey": "developer-profile",
+      "preserveOnSync": false,
+      "features": [
+        {
+          "title": "Explore My Projects Hub",
+          "description": "Searchable, filterable, sortable showcase of every project with custom logos, versions, Live Demo, and Source Code actions."
+        },
+        {
+          "title": "Rich Detail Pages",
+          "description": "Every project has a dedicated page with full features, how-it-works flow, setup guide, developer notes, and changelog."
+        },
+        {
+          "title": "Views & Download Metrics",
+          "description": "Real download counts synced from GitHub Releases plus lightweight per-project view tracking with honest fallbacks."
+        },
+        {
+          "title": "Auto-Sync GitHub Action",
+          "description": "Scheduled workflow scans repositories, detects new apps and new releases, generates logos/pages, and updates README automatically."
+        },
+        {
+          "title": "Optional Gemini AI Summaries",
+          "description": "Supports an optional GEMINI_API_KEY secret to write polished release notes and feature summaries automatically."
+        },
+        {
+          "title": "Smart Project Assistant",
+          "description": "Built-in interactive guide powered by data/projects.json that answers questions about apps, features, setup, and new versions."
+        }
+      ],
+      "howItWorks": [
+        {
+          "step": "01",
+          "title": "Centralized JSON Catalog",
+          "description": "All project cards, detail pages, the What's New strip, and the Project Assistant read from one file: data/projects.json."
+        },
+        {
+          "step": "02",
+          "title": "Automated Discovery Workflow",
+          "description": "scripts/sync_projects.py runs daily via GitHub Actions to detect new repos, releases, download counts, and README updates."
+        },
+        {
+          "step": "03",
+          "title": "Instant GitHub Pages Deploy",
+          "description": "Whenever main updates, pages.yml publishes the latest portfolio site automatically with zero build overhead."
+        }
+      ],
+      "setupSteps": [
+        {
+          "title": "Clone & Preview Locally",
+          "description": "Serve the root folder with any static server so fetch() can load data/projects.json cleanly.",
+          "command": "python3 -m http.server 8000"
+        },
+        {
+          "title": "Run Project Sync Manually",
+          "description": "Execute the sync script locally or trigger the 'Sync Portfolio Projects' GitHub Action.",
+          "command": "python3 scripts/sync_projects.py"
+        },
+        {
+          "title": "Add Optional Gemini AI Secret",
+          "description": "Go to repo Settings → Secrets and variables → Actions and add GEMINI_API_KEY for AI-powered summaries on new versions."
+        }
+      ],
+      "notes": "The top banner and badges in README.md are preserved untouched while the projects showcase block between <!-- PROJECTS:START --> and <!-- PROJECTS:END --> stays synced automatically.",
+      "changelog": [
+        {
+          "version": "v2.0.0",
+          "date": "2026-12-31",
+          "title": "Premium Hub, Auto-Sync & Smart Assistant",
+          "changes": [
+            "Added custom SVG logos for all projects, search/filter/sort controls, and MathVerse Pro.",
+            "Built data-driven project detail pages with features, how-it-works, setup guides, and changelogs.",
+            "Added GitHub Actions auto-updater with optional GEMINI_API_KEY AI enrichment and built-in Project Assistant."
+          ]
+        },
+        {
+          "version": "v1.0.0",
+          "date": "2026-12-24",
+          "title": "Initial Portfolio & Profile",
+          "changes": [
+            "Launched dark-rose GitHub profile README, custom SVG banner, and GitHub Pages portfolio."
+          ]
+        }
+      ]
+    }
+  ]
+}
