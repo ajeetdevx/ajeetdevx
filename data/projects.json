@@ -3,11 +3,11 @@
     "owner": "ajeetdevx",
     "displayName": "Ajeet Vishwakarma",
     "portfolioUrl": "https://ajeetdevx.github.io/ajeetdevx/",
-    "lastSyncedAt": "2026-12-31T18:20:00Z",
+    "lastSyncedAt": "2027-01-01T06:56:53Z",
     "aiProvider": "deterministic-fallback",
     "counterNamespace": "ajeetdevx-portfolio",
     "totalProjects": 4,
-    "totalDownloads": 12,
+    "totalDownloads": 13,
     "latestUpdates": [
       {
         "date": "2026-12-25",
@@ -33,7 +33,11 @@
       "tagline": "Your all-in-one lightweight AI workspace for web and Android.",
       "description": "A responsive AI workspace featuring chat, writing, coding, study, image, translation, and summarization tool previews — bundled as both a static web app and an offline-capable Android WebView APK.",
       "category": "AI",
-      "tags": ["AI Workspace", "Web + Android", "Offline"],
+      "tags": [
+        "AI Workspace",
+        "Web + Android",
+        "Offline"
+      ],
       "visibility": "public",
       "status": "Active · Demo Mode",
       "isNew": false,
@@ -48,9 +52,14 @@
       "version": "v2.0.0",
       "sizeLabel": "36.8 KB APK",
       "platform": "Web + Android",
-      "techStack": ["HTML5", "CSS3", "JavaScript", "Android WebView"],
+      "techStack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Android WebView"
+      ],
       "stars": 1,
-      "downloads": 12,
+      "downloads": 13,
       "updatedAt": "2026-12-23T16:38:23Z",
       "metricsKey": "anvil-ai",
       "preserveOnSync": false,
@@ -134,7 +143,11 @@
       "tagline": "Complete Class 1–12 Mathematics learning platform with Hindi & English support.",
       "description": "A colorful, modern math education website designed for students from basic to competitive levels — covering chapters, practice questions, mock tests, downloadable notes, formula bank, and progress tracking.",
       "category": "Education",
-      "tags": ["Class 1–12", "Hindi + English", "EdTech"],
+      "tags": [
+        "Class 1–12",
+        "Hindi + English",
+        "EdTech"
+      ],
       "visibility": "public",
       "status": "Active · Web App",
       "isNew": true,
@@ -149,7 +162,12 @@
       "version": "v1.0.0",
       "sizeLabel": "Static Web App",
       "platform": "Web (Responsive)",
-      "techStack": ["HTML5", "CSS3", "JavaScript", "LocalStorage"],
+      "techStack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "LocalStorage"
+      ],
       "stars": 0,
       "downloads": null,
       "updatedAt": "2026-12-25T06:53:42Z",
@@ -234,7 +252,11 @@
       "tagline": "Curated Android APK catalog with search, filters, and direct downloads.",
       "description": "A polished Android APK catalog and installer app designed for browsing trusted apps, searching quickly, filtering by category, inspecting file sizes and versions, and downloading APKs cleanly.",
       "category": "Android",
-      "tags": ["Android", "APK Catalog", "Utility"],
+      "tags": [
+        "Android",
+        "APK Catalog",
+        "Utility"
+      ],
       "visibility": "public",
       "status": "Catalog Ready",
       "isNew": false,
@@ -249,7 +271,12 @@
       "version": "2026.12.24",
       "sizeLabel": "819.1 KB APK",
       "platform": "Android (Kotlin)",
-      "techStack": ["Kotlin", "Android", "Automation", "APK"],
+      "techStack": [
+        "Kotlin",
+        "Android",
+        "Automation",
+        "APK"
+      ],
       "stars": 0,
       "downloads": null,
       "updatedAt": "2026-12-24T12:00:00Z",
@@ -332,7 +359,11 @@
       "tagline": "Auto-updating GitHub profile README and dark-rose portfolio hub.",
       "description": "Ajeet Vishwakarma's public GitHub profile and responsive portfolio website — featuring live project discovery, view & download tracking, rich project guides, a smart Project AI assistant, and automated version syncing.",
       "category": "Web",
-      "tags": ["Portfolio", "Automation", "GitHub Pages"],
+      "tags": [
+        "Portfolio",
+        "Automation",
+        "GitHub Pages"
+      ],
       "visibility": "public",
       "status": "Live",
       "isNew": false,
@@ -347,10 +378,16 @@
       "version": "v2.0.0",
       "sizeLabel": "Static Site",
       "platform": "Web (GitHub Pages)",
-      "techStack": ["HTML5", "CSS3", "JavaScript", "GitHub Actions", "Python"],
-      "stars": 1,
+      "techStack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "GitHub Actions",
+        "Python"
+      ],
+      "stars": 0,
       "downloads": null,
-      "updatedAt": "2026-12-31T18:20:00Z",
+      "updatedAt": "2026-12-31T18:36:43Z",
       "metricsKey": "developer-profile",
       "preserveOnSync": false,
       "features": [
